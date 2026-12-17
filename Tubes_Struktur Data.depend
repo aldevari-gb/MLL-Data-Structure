@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1797084486 source:e:\kuliah\kuliah\struktur data\tubes_struktur data\keluarga.cpp
+	"keluarga.h"
+
+1797084461 e:\kuliah\kuliah\struktur data\tubes_struktur data\keluarga.h
+	<iostream>
+	<string>
+
+1797486139 source:d:\tubes_struktur data\main.cpp
+	<iostream>
+	<string>
+	<cctype>
+	"keluarga.h"
+
+1797084460 d:\tubes_struktur data\keluarga.h
+	<iostream>
+	<string>
+
+1797146394 source:d:\tubes_struktur data\keluarga.cpp
+	"keluarga.h"
+
